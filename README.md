@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4296](https://img.shields.io/badge/unsolved--science-PR%20%234296-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4296)
 
 This repository resolves in the affirmative **Andre Nies's Problem 15(a)** from *Open Problems in Computability Theory and Descriptive Set Theory* ([arXiv:2507.03972](https://arxiv.org/abs/2507.03972), Section 6, lines 345–362):
 
