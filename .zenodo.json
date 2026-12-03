@@ -1,0 +1,27 @@
+{
+  "title": "Affirmative Resolution of Andre Nies's Problem 15(a) on Computable Profinite Groups and Unsolvable Word Problems (arXiv:2507.03972 in Lean 4)",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4 (v4.36.0, 1,778 lines, zero external imports) formalization and Python verification suite resolving Part (a) of Andre Nies's Problem 15 from Open Problems in Computability Theory and Descriptive Set Theory (arXiv:2507.03972, lines 345-362). Constructs an explicit 2-generated effectively residually finite Pi_1^0-group L = F_2/N embedding via two computable paths into a computable profinite inverse limit yet having Pi_1^0-complete (unsolvable) word problem.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "computable group theory",
+    "profinite groups",
+    "word problem",
+    "effectively residually finite",
+    "Pi_1^0 groups",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2507.03972",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}

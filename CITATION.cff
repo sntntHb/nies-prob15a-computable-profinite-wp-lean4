@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Affirmative Resolution of Andre Nies's Problem 15(a) on Computable Profinite Groups and Unsolvable Word Problems in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/nies-prob15a-computable-profinite-wp-lean4"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - computable-group-theory
+  - profinite-groups
+  - word-problem
+  - lean4
+references:
+  - type: article
+    title: "Open Problems in Computability Theory and Descriptive Set Theory"
+    year: 2025
+    identifiers:
+      - type: arxiv
+        value: "2507.03972"
