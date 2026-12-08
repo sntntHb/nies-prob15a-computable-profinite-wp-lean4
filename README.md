@@ -1,6 +1,7 @@
 # Affirmative Resolution of Andre Nies's Problem 15(a) (`ARXM-30160`)
 
 [![Verify Lean 4](https://github.com/sntntHb/nies-prob15a-computable-profinite-wp-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/nies-prob15a-computable-profinite-wp-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24832089.svg)](https://doi.org/10.5281/zenodo.24832089)
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4296](https://img.shields.io/badge/unsolved--science-PR%20%234296-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4296)
@@ -12,6 +13,11 @@ This repository resolves in the affirmative **Andre Nies's Problem 15(a)** from 
 *(Scope note: This repository proves **Part (a)** completely in the affirmative; Parts (b) and (c) at lines 359–360 remain open.)*
 
 ---
+
+## Zenodo Archive
+
+- **Version `v1.0.0` DOI:** [`10.5281/zenodo.24832089`](https://doi.org/10.5281/zenodo.24832089) ([Record 24832089](https://zenodo.org/records/24832089))
+- **Concept DOI (all versions):** [`10.5281/zenodo.24832088`](https://doi.org/10.5281/zenodo.24832088)
 
 ## Construction Summary (`L = F_2 / N`)
 
